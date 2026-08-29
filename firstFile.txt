@@ -1,7 +1,7 @@
 Step 7 change 1
 Step 7 change 2
-Line 3
-Line 4
+Step 8 change 3
+Step 8 change 4
 Line 5
 Line 6
 Line 7
