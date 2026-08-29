@@ -1,5 +1,5 @@
-Second line 1
-Second line 2
+git_2 line A
+git_2 line B
 Second line 3
 Second line 4
 Second line 5
